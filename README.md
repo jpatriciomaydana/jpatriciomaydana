@@ -25,6 +25,13 @@ Hoy soy Full Stack Developer egresado de Henry. Desarrollo aplicaciones web comp
 Hoy llevo todo eso al desarrollo web.
 Combino la mirada técnica con la experiencia de haber estado del otro lado del mostrador: sé atender clientes, trabajar bajo presión y llevar adelante un negocio real.
 
+## ⭐ Especialidad de la casa
+
+**[Jetty Wallet](https://jetty-wallet.vercel.app)**: billetera digital multimoneda para viajeros (ARS, COP, EUR y USD).
+Proyecto final de Henry. Hicimos el frontend entre dos.
+
+`React 19` `TypeScript` `Vite` `Tailwind CSS` `React Router` `Vitest`
+
 ## 🍇 Para degustar
 
 Mirá [mis proyectos](https://github.com/jpatriciomaydana?tab=repositories).
