@@ -1,16 +1,35 @@
-## Hi there 👋
+![Developer Full Stack](banner.png)
 
-<!--
-**jpatriciomaydana/jpatriciomaydana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```text
+                   juan@maydana
+   .---------.     -----------------------------------------
+   |         |     Rol ........... Full Stack Developer Jr.
+   |~~~~~~~~~|     Cosecha ....... Henry, 2026
+   |:::::::::|     Origen ........ Bahía Blanca, Argentina
+    \:::::::/      Frontend ...... React, TypeScript, Vite
+     '.:::.'       Backend ....... Node.js, Express
+       | |         Datos ......... PostgreSQL, Firebase
+       | |         Testing ....... Jest, Vitest, Postman
+    ___| |___      Deploy ........ Vercel, Railway, AWS
+   '---------'     Maridaje ...... Turismo y gastronomía
+```
 
-Here are some ideas to get you started:
+## 👋 Hola, soy Juan
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Mi camino a la tecnología no fue el tradicional, y eso es lo que me diferencia.
+
+Tuve un restaurante en El Chaltén y un bar de vinos en Esquel.
+Hoy soy Full Stack Developer egresado de Henry. Desarrollo aplicaciones web completas: interfaces con React y TypeScript, APIs con Node.js y Express, bases de datos en PostgreSQL, testing con Jest y Vitest, y despliegue en la nube con AWS y Vercel. Trabajo con Git y GitHub, donde podés ver mis proyectos. 
+
+Hoy llevo todo eso al desarrollo web.
+Combino la mirada técnica con la experiencia de haber estado del otro lado del mostrador: sé atender clientes, trabajar bajo presión y llevar adelante un negocio real.
+
+## 🍇 Para degustar
+
+Mirá [mis proyectos](https://github.com/jpatriciomaydana?tab=repositories).
+
+## 🥂 Reservas
+
+Busco mi primer puesto como developer. ¿Charlamos?
+
+[LinkedIn](https://linkedin.com/in/juanpmaydana) · maydanajp@gmail.com
