@@ -1,4 +1,6 @@
-![Developer Full Stack](banner.png)
+## 👋 Hola mundo!!!, soy Juan
+
+![Developer Full Stack](Banner%20Menu%20y%20Reserva%20Kottabos.png)
 
 ```text
                    juan@maydana
@@ -14,7 +16,6 @@
    '---------'     Maridaje ...... Turismo y gastronomía
 ```
 
-## 👋 Hola, soy Juan
 
 Mi camino a la tecnología no fue el tradicional, y eso es lo que me diferencia.
 
