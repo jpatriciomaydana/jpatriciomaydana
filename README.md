@@ -28,7 +28,7 @@ Combino la mirada técnica con la experiencia de haber estado del otro lado del 
 ## ⭐ Especialidad de la casa
 
 **[Jetty Wallet](https://jetty-wallet.vercel.app)**: billetera digital multimoneda para viajeros (ARS, COP, EUR y USD).
-Proyecto final de Henry. Hicimos el frontend entre dos.
+Proyecto grupal final de Henry . Se hizo entre 4 compañeros y fuimos 2 los que hicimos el frontend.
 
 `React 19` `TypeScript` `Vite` `Tailwind CSS` `React Router` `Vitest`
 
